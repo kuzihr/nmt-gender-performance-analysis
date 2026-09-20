@@ -20,6 +20,10 @@ After importing the datasets, I used Power Query for data transformations. Four 
 
 The next step was DAX. I added two calculated columns: Ball_Intervals and Subject_Category to the 'ball' table. After that, I created measures and organized them into separate tables: 'measures' and 'measures filtered'.
 
+## 👁️ Preview
+
+![retail_sales](https://github.com/user-attachments/assets/e688dcd5-00b4-4a7c-a1f7-0591d6a6fab0)
+
 ## 🔍 Insights
 
 ### Humanities
